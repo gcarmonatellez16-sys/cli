@@ -1,4 +1,9 @@
----
+{
+  "name": "dep2",
+  "dependencies": {
+    "dep1": "~1.1.1"
+  }
+}---
 title: npm-outdated
 section: 1
 description: Check for outdated packages
